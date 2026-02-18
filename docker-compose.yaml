@@ -1,0 +1,36 @@
+version: "3.8"
+
+services:
+  holmes:
+    depends_on:
+      - mcp
+    # build: .
+    image: us-central1-docker.pkg.dev/genuine-flight-317411/devel/holmes
+    environment:
+      - OPENAI_API_KEY=a
+      - OPENAI_API_BASE=http://localhost:4141
+      - model=gpt-5.2
+      - CONFLUENCE_USER=michael_tse@cathaypacific.com
+      - CONFLUENCE_API_KEY=
+      - CONFLUENCE_BASE_URL=https://cathaypacific-prod.atlassian.net
+      # - HOLMES_CONFIG_PATH=root/.holmes/config.yaml
+    volumes:
+      - ./runTimeVolume/holmes:/root/.holmes
+      # - ./runTimeVolume/holmes/config.yaml:/etc/holmes/config/custom_toolset.yaml:ro
+      - ./runTimeVolume/runbooks:/etc/holmes/runbooks:ro
+      - ./docker-entrypoint.sh:/docker-entrypoint.sh:ro
+    network_mode: host
+    stdin_open: true
+    tty: true
+    # entrypoint: ["/bin/sh", "/docker-entrypoint.sh", "python", "server.py"]
+    command: ["ask", "can u check the health of eye contact application in aws eks? Please follow the runbook. Is there any issue?", "--refresh-toolsets"]
+    # can u check what service are running in aws ecs cluster? Is there any issue?
+  mcp:
+    image: public.ecr.aws/awslabs-mcp/awslabs/aws-api-mcp-server:latest
+    environment:
+      - AWS_REGION=ap-southeast-1
+      - AWS_ACCESS_KEY_ID=
+      - AWS_SECRET_ACCESS_KEY=
+      - AWS_API_MCP_TRANSPORT=streamable-http
+      - AUTH_TYPE=no-auth
+    network_mode: host

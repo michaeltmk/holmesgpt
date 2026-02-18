@@ -1,0 +1,362 @@
+[
+  {
+    "enabled": false,
+    "name": "cilium/core",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "hubble/observability",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": true,
+    "name": "confluence",
+    "type": "built-in",
+    "path": null,
+    "status": "enabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "aks/core",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "kubernetes/core",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "kubernetes/live-metrics",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "kubernetes/kube-prometheus-stack",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "kubernetes/krew-extras",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": true,
+    "name": "helm/core",
+    "type": "built-in",
+    "path": null,
+    "status": "enabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "aks/node-health",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "docker/core",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "slab",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "openshift/core",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "openshift/logs",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "openshift/live-metrics",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "openshift/security",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "argocd/core",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": true,
+    "name": "core_investigation",
+    "type": "built-in",
+    "path": null,
+    "status": "enabled",
+    "error": null
+  },
+  {
+    "enabled": true,
+    "name": "internet",
+    "type": "built-in",
+    "path": null,
+    "status": "enabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "robusta",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "opensearch/status",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "grafana/loki",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "grafana/tempo",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "newrelic",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "grafana/dashboards",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "notion",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "kafka/admin",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "datadog/logs",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "datadog/general",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "datadog/metrics",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "datadog/traces",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "opensearch/logs",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "opensearch/traces",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "opensearch/query_assist",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "coralogix",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "rabbitmq/core",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": true,
+    "name": "git",
+    "type": "built-in",
+    "path": null,
+    "status": "enabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "bash",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "MongoDBAtlas",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": true,
+    "name": "runbook",
+    "type": "built-in",
+    "path": null,
+    "status": "enabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "azure/sql",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "servicenow/tables",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "prometheus/metrics",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": false,
+    "name": "kubernetes/logs",
+    "type": "built-in",
+    "path": null,
+    "status": "disabled",
+    "error": null
+  },
+  {
+    "enabled": true,
+    "name": "aws_api",
+    "type": "mcp",
+    "path": null,
+    "status": "enabled",
+    "error": null
+  }
+]
